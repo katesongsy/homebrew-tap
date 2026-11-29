@@ -4,30 +4,30 @@ require "open3"
 class Dort < Formula
   desc "Experimental, TUI-first local dotfile manager with guarded recovery"
   homepage "https://github.com/katesongsy/dort"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/katesongsy/dort/releases/download/v0.3.0/dort-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9b69daac306dd50c41a7a94f9785ab6fad2d83a0215b2ef4d11c26d715a02f3c"
+      url "https://github.com/katesongsy/dort/releases/download/v0.4.0/dort-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "34b8fbe31b1e2a277e4bfb945b53eb798e2842bfde6da2511d08a66005f40eac"
     end
     on_intel do
-      url "https://github.com/katesongsy/dort/releases/download/v0.3.0/dort-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e01df91687e2251b1558b6887996a8a9006eff2cd1b3ff4f90b5ffda45f9dc32"
+      url "https://github.com/katesongsy/dort/releases/download/v0.4.0/dort-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9b595ef55dd5ec18b3d72369c14fcd944784bb4ab18be8decca07610b7683114"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/katesongsy/dort/releases/download/v0.3.0/dort-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "24ab061e13f2bf477aa25b397dae090e688b9000aa9726b26a55ddb02eee0bff"
+      url "https://github.com/katesongsy/dort/releases/download/v0.4.0/dort-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1efc255c44a2c6a3f8e20b42d5ba239d4bd46f29eae6f950a12d9741cadb3dd6"
     end
     on_intel do
-      url "https://github.com/katesongsy/dort/releases/download/v0.3.0/dort-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c052909a77f5a3ddd79698b038fb79697a9fe45ae9f47185bee9d1af0d33354b"
+      url "https://github.com/katesongsy/dort/releases/download/v0.4.0/dort-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "58c8d4713c1381ffc0a9c61e614aee61dee2ee5a82001b8d9c51150f83622428"
     end
   end
 
