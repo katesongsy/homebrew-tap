@@ -1,23 +1,23 @@
 {
-  "version": "0.6.0",
-  "tag": "v0.6.0",
-  "commit": "d6a5b170fe450c650b39ec31b3606ee8cc8fda8f",
+  "version": "0.7.0",
+  "tag": "v0.7.0",
+  "commit": "047e9f9b33d16b87d7a9c048e864b065ee1f3e00",
   "targets": {
     "aarch64-apple-darwin": {
-      "url": "https://github.com/katesongsy/dort/releases/download/v0.6.0/dort-v0.6.0-aarch64-apple-darwin.tar.gz",
-      "archive_sha256": "082f53907491ab0bb56504b1a2226b8a18744287c047ee8f85b1ba7b345f107d"
+      "url": "https://github.com/katesongsy/dort/releases/download/v0.7.0/dort-v0.7.0-aarch64-apple-darwin.tar.gz",
+      "archive_sha256": "a58fc77b19fdcda10757cba43b1352ca9f51e6c06fd1241378dd39ba567a7458"
     },
     "x86_64-apple-darwin": {
-      "url": "https://github.com/katesongsy/dort/releases/download/v0.6.0/dort-v0.6.0-x86_64-apple-darwin.tar.gz",
-      "archive_sha256": "670bf9b983529c564124518faac4c94ba96d906215f9ece2cc8ed97fc6ec818a"
+      "url": "https://github.com/katesongsy/dort/releases/download/v0.7.0/dort-v0.7.0-x86_64-apple-darwin.tar.gz",
+      "archive_sha256": "b7b9e021abf66fee25d270328d237702e01dcacd0e8422c642c7387fd24f9345"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/katesongsy/dort/releases/download/v0.6.0/dort-v0.6.0-aarch64-unknown-linux-gnu.tar.gz",
-      "archive_sha256": "fa7e9eab5e64642136b0084e8747c5ef21d7fb3aa9c787007058ff8e42a2007a"
+      "url": "https://github.com/katesongsy/dort/releases/download/v0.7.0/dort-v0.7.0-aarch64-unknown-linux-gnu.tar.gz",
+      "archive_sha256": "c531baea65822b5159817238f1704a2c6f474acbf4fbe708a9e56357c8ccf26c"
     },
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/katesongsy/dort/releases/download/v0.6.0/dort-v0.6.0-x86_64-unknown-linux-gnu.tar.gz",
-      "archive_sha256": "fdcbbb63f917166ac286f3cccb2cc5300d55d02187ee1ca95d3d41984d024029"
+      "url": "https://github.com/katesongsy/dort/releases/download/v0.7.0/dort-v0.7.0-x86_64-unknown-linux-gnu.tar.gz",
+      "archive_sha256": "b26ffd105215867e867b7c27319c5460c4c766ece7dac3e2d84ddeefc9c0ca66"
     }
   }
 }
